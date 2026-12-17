@@ -330,7 +330,7 @@ const RECIPES = [
         servings: '4 servings (about 175 kcal each, or about 200 kcal with protein powder)',
         baseIngredients: [
             '1 tin (400ml) full-fat coconut milk, chilled for 24 hours',
-            '15g sugar',
+            '15g honey (about 1 tablespoon)',
             '15g cocoa powder',
             '1 scoop protein powder (optional)'
         ],
@@ -340,10 +340,10 @@ const RECIPES = [
         instructions: [
             'Refrigerate the tin of full-fat coconut milk for 24 hours.',
             'Open the tin and tip everything into a large bowl, including the watery part (do not drain it). Whip until stiff.',
-            'Add the sugar and cocoa powder (and the protein powder, if using) and mix well.',
+            'Add the honey and cocoa powder (and the protein powder, if using) and mix well.',
             'Divide between 4 small pots or glasses and refrigerate for a further 12 hours before serving.'
         ],
-        benefit: 'Made from just coconut milk, sugar and cocoa powder, it is gluten-free, dairy-free and gelatine-free (check your labels). It has roughly 5g of sugar per 100g, compared with around 16-22g in the supermarket chocolate mousses I checked. The coconut milk makes it higher in fat, but we all need some fat in our diet. Calorie and sugar figures are estimates and vary by brand.'
+        benefit: 'Made from just coconut milk, honey and cocoa powder, it is gluten-free, dairy-free and gelatine-free (check your labels). It has roughly 4-5g of sugar per 100g, compared with around 16-22g in the supermarket chocolate mousses I checked. Calorie and sugar figures are estimates and vary by brand.'
     },
     {
         id: 'high-protein-gf-banana-bread',
