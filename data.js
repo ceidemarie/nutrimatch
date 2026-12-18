@@ -323,6 +323,69 @@ const ARTICLES = [
    --------------------------------------------------------------------- */
 const RECIPES = [
     {
+        id: 'easy-chicken-jalfrezi',
+        image: 'images/chicken-jalfrezi.jpg',
+        imageAlt: 'Chicken jalfrezi in a rich tomato sauce served with yellow basmati rice and a gluten-free flatbread',
+        title: 'Easy Jalfrezi with Rice (Vegan, Tofu or Chicken)',
+        category: 'Mains',
+        prepTime: '10 mins prep + about 15 mins simmering with the chicken',
+        servings: '2 servings',
+        baseIngredients: [
+            '1 tin (400g) plum tomatoes',
+            '1 heaped tablespoon mild curry powder',
+            '2 fresh green chillies, finely diced (use more or less to taste)',
+            '1 tsp turmeric',
+            '1 onion, diced',
+            '1 pepper, cut into pieces about 2cm x 2cm (red works well, but any colour is fine)',
+            '150ml light coconut milk',
+            '1 chicken breast, diced (or diced tofu for a vegan version)',
+            'Basmati rice (or rice of your choice), to serve',
+            'Gluten-free flatbread, to serve (optional)'
+        ],
+        substitutions: [
+            { ingredient: 'Protein', option: 'Swap the chicken for tofu to make it vegan, or leave the protein out and have it as a vegetable curry.' },
+            { ingredient: 'Rice', option: 'Basmati or any rice you like. Always rinse it 3 times before boiling.' },
+            { ingredient: 'Curry powder', option: 'I use Lidl\'s mild curry powder, which is gluten-free. Always check the label, as some blends contain wheat.' },
+            { ingredient: 'Flatbread', option: 'I like it with a gluten-free flatbread. Sainsbury\'s often has reduced free-from breads, which are worth freezing.' },
+            { ingredient: 'Chillies', option: 'I like it spicy. Use more or fewer chillies to suit you.' }
+        ],
+        instructions: [
+            'Rinse your rice 3 times under cold water before you boil it.',
+            'Tip the tinned tomatoes into a pan and cut them up in the pan.',
+            'Add the curry powder, green chillies and turmeric, then simmer.',
+            'Add the diced onion and peppers and simmer until they are soft.',
+            'Stir in the coconut milk.',
+            'Add the diced chicken breast (or tofu) and simmer for 15 minutes, until the chicken is cooked through with no pink meat.',
+            'Cook the rice following the packet instructions and serve alongside.'
+        ],
+        benefit: 'Made from tinned tomatoes, fresh onion, peppers, chillies and spices instead of a jar sauce, so it is simple and fresh. Gluten-free and dairy-free when made with a gluten-free curry powder (check your labels). Easy to make vegan by swapping the chicken for tofu.'
+    },
+    {
+        id: 'homemade-chicken-stock-cubes',
+        title: 'Homemade Chicken Stock Cubes',
+        category: 'Basics',
+        prepTime: '4-6 hrs gentle simmer + reducing + setting overnight',
+        servings: 'Makes 4-6 cubes',
+        baseIngredients: [
+            '1 roast chicken carcass, with the meat removed',
+            'Water, enough to cover the carcass',
+            'Salt and pepper, a small pinch (the stock gets stronger as it reduces)'
+        ],
+        substitutions: [
+            { ingredient: 'Re-using the bones', option: 'You can boil the same carcass up to 3 times. Each batch comes out lighter in flavour and sets less firmly, so the first batch gives the richest cubes. Use the later batches in soups.' },
+            { ingredient: 'Storage', option: 'Container or ice cube tray, whichever you have.' }
+        ],
+        instructions: [
+            'Put the carcass in a large pan, cover with water and add a small pinch of salt and pepper.',
+            'Bring to the boil, then turn down to a low heat and leave to simmer gently for 4-6 hours.',
+            'Drain the liquid into a clean pan and throw away the bones.',
+            'Simmer the liquid until it has reduced right down and is concentrated.',
+            'Pour into a container or an ice cube tray and leave to cool, then refrigerate. It should set into a jelly.',
+            'Once set, pop out the cubes. Keep them in the fridge for a few days, or freeze them for longer.'
+        ],
+        benefit: 'Made from just a roast chicken carcass, water, salt and pepper, so there is nothing added and it is naturally gluten-free and dairy-free. Simmering the bones slowly releases gelatin, a protein, which is why a good stock sets to a jelly in the fridge, and the stock also contains small amounts of minerals from the bones. Research on the health effects of bone broth itself is still limited. A great way to use the carcass after a roast.'
+    },
+    {
         id: 'easy-strawberry-compote',
         isFree: true,
         title: 'Easy Strawberry Compote',

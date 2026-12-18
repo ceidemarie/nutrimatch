@@ -231,7 +231,7 @@
     function recipeCard(r) {
         return `
         <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
-            ${r.image ? `<img src="${r.image}" alt="${r.imageAlt || r.title}" loading="lazy" class="w-full max-h-96 object-cover rounded-xl">` : ''}
+            ${r.image ? `<img src="${r.image}" alt="${r.imageAlt || r.title}" loading="lazy" class="w-full max-w-xs mx-auto aspect-square object-cover rounded-xl">` : ''}
             <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 border-b border-slate-100 pb-3">
                 <div>
                     <h3 class="font-bold text-slate-900 text-xl">${r.title}</h3>
