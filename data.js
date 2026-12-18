@@ -323,6 +323,60 @@ const ARTICLES = [
    --------------------------------------------------------------------- */
 const RECIPES = [
     {
+        id: 'easy-strawberry-compote',
+        isFree: true,
+        title: 'Easy Strawberry Compote',
+        category: 'Toppings',
+        prepTime: '20-30 mins simmering',
+        servings: '6 servings of 2-3 tablespoons (about 20 kcal each)',
+        baseIngredients: [
+            '1 punnet (400g) reduced or slightly soft strawberries',
+            '2 pumps sugar-free vanilla syrup (optional)'
+        ],
+        substitutions: [
+            { ingredient: 'Sugar-free vanilla syrup', option: 'Optional. Leave it out for a compote made from strawberries only.' }
+        ],
+        instructions: [
+            'Add the strawberries to a saucepan (discard any that are mouldy).',
+            'Simmer for 20-30 minutes until they break down to a liquid consistency.',
+            'Stir in the vanilla syrup, if using.',
+            'Spoon over your yoghurt bowl.'
+        ],
+        benefit: 'A great way to use up reduced strawberries instead of throwing them away. It has roughly 8-10g of sugar per 100g, compared with around 61g per 100g in the supermarket strawberry jams I checked, and about 40-50 kcal per 100g compared with around 260. Gluten-free and dairy-free (check the syrup label). Calorie and sugar figures are estimates.'
+    },
+    {
+        id: 'homemade-chicken-soup',
+        title: 'Homemade Chicken Soup',
+        category: 'Soups',
+        prepTime: 'A few hours simmering the stock, then cook until the veg is soft',
+        servings: '4 servings (about 190 kcal each)',
+        baseIngredients: [
+            'A food bag full of vegetable scraps and peelings',
+            'Water, enough to cover the scraps',
+            'Salt and pepper, to taste',
+            '1 onion, finely diced',
+            '2 medium potatoes, cubed',
+            '2 carrots, cubed',
+            '1 tbsp olive spread (optional, for extra savoury flavour)',
+            'Homemade stock cubes, or 2 chicken stock cubes',
+            '2 whole chicken breasts'
+        ],
+        substitutions: [
+            { ingredient: 'Stock cubes', option: 'Use your homemade stock cubes if you have them. If not, 2 Knorr chicken stock cubes work (they are listed as gluten-free in UK supermarkets and contain celery).' },
+            { ingredient: 'Olive spread', option: 'Optional. Check the label if you need it dairy-free.' }
+        ],
+        instructions: [
+            'Save your vegetable scraps and peelings until you have a food bag full.',
+            'Boil the scraps in a saucepan of water with salt and pepper, then leave to simmer for a few hours. Taste until you are happy with the flavour.',
+            'Drain off the scraps and keep the stock.',
+            'Add the diced onion, cubed potato and cubed carrots to the stock.',
+            'Add your homemade stock cubes (or 2 chicken stock cubes) and the olive spread, if using.',
+            'Simmer until you are happy with the flavour and the veg is soft.',
+            'Add the chicken breasts and cook on low until cooked through, with no pink meat. Remove, shred, then stir back in.'
+        ],
+        benefit: 'Uses up vegetable scraps and peelings that would normally be thrown away, with a homemade stock as the base. Gluten-free and dairy-free when made with homemade stock cubes or ones labelled gluten-free and dairy-free (check your labels). Calorie figures are estimates and depend on your portion size.'
+    },
+    {
         id: 'coconut-chocolate-protein-mousse',
         title: 'Coconut Chocolate Mousse (Optional Protein)',
         category: 'Desserts',
