@@ -346,6 +346,8 @@ const RECIPES = [
     },
     {
         id: 'homemade-chicken-soup',
+        image: 'images/chicken-soup.jpg',
+        imageAlt: 'A bowl of homemade chicken soup with shredded chicken, carrot and celery',
         title: 'Homemade Chicken Soup',
         category: 'Soups',
         prepTime: 'A few hours simmering the stock, then cook until the veg is soft',
@@ -401,6 +403,8 @@ const RECIPES = [
     },
     {
         id: 'high-protein-gf-banana-bread',
+        image: 'images/protein-banana-bread.jpg',
+        imageAlt: 'A sliced high-protein banana bread with chocolate chunks on a blue-rimmed plate',
         title: 'High-Protein Gluten-Free Banana Bread',
         category: 'Energy & Gut Health',
         prepTime: '10 mins prep | 45-50 mins bake @ 180°C',
